@@ -158,7 +158,6 @@ function Dora() {
             }}
           >
           </a>
-          ]
         </p>
 
         <div id="dora-video" className="project-video-box--native">
