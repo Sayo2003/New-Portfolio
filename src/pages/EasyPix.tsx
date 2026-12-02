@@ -2,16 +2,16 @@ import "./ProjectDetail.css";
 
 function EasyPix() {
   const galleryRowOne = [
-    { src: "/images/image 7.png", alt: "Analogue photograph 1 by EasyPix" },
-    { src: "/images/image 8.png", alt: "Analogue photograph 2 by EasyPix" },
-    { src: "/images/image 9.png", alt: "Analogue photograph 3 by EasyPix" },
-    { src: "/images/image 10.png", alt: "Analogue photograph 4 by EasyPix" },
+    { src: "./images/image 7.png", alt: "Analogue photograph 1 by EasyPix" },
+    { src: "./images/image 8.png", alt: "Analogue photograph 2 by EasyPix" },
+    { src: "./images/image 9.png", alt: "Analogue photograph 3 by EasyPix" },
+    { src: "./images/image 10.png", alt: "Analogue photograph 4 by EasyPix" },
   ];
 
   const galleryRowTwo = [
-    { src: "/images/image 11.png", alt: "Analogue photograph 5 by EasyPix" },
-    { src: "/images/image 12.png", alt: "Analogue photograph 6 by EasyPix" },
-    { src: "/images/image 13.png", alt: "Analogue photograph 7 by EasyPix" },
+    { src: "./images/image 11.png", alt: "Analogue photograph 5 by EasyPix" },
+    { src: "./images/image 12.png", alt: "Analogue photograph 6 by EasyPix" },
+    { src: "./images/image 13.png", alt: "Analogue photograph 7 by EasyPix" },
   ];
 
   return (
@@ -21,7 +21,7 @@ function EasyPix() {
       </h1>
 
       <div className="project-hero-media">
-        <img src="/images/camera.png" alt="EasyPix 35mm film camera" />
+        <img src="./images/camera.png" alt="EasyPix 35mm film camera" />
       </div>
 
       <section className="project-section">
@@ -123,11 +123,11 @@ function EasyPix() {
 
         <div className="project-two-col">
           <figure className="project-figure">
-            <img src="/images/first page.png" alt="Storyboard First Page" />
+            <img src="./images/first page.png" alt="Storyboard First Page" />
             <figcaption className="project-caption">First Page</figcaption>
           </figure>
           <figure className="project-figure">
-            <img src="/images/second page.png" alt="Storyboard Second Page" />
+            <img src="./images/second page.png" alt="Storyboard Second Page" />
             <figcaption className="project-caption">Second Page</figcaption>
           </figure>
         </div>
@@ -143,7 +143,7 @@ function EasyPix() {
         </p>
 
         <figure className="project-figure project-figure--wide">
-          <img src="/images/image editor.png" alt="Image Editor screenshot" />
+          <img src="./images/image editor.png" alt="Image Editor screenshot" />
           <figcaption className="project-caption">Image Editor</figcaption>
         </figure>
 
@@ -215,13 +215,13 @@ function EasyPix() {
         <div className="project-two-col">
           <figure className="project-figure">
             <img
-              src="/images/behind the scene 1.png"
+              src="./images/behind the scene 1.png"
               alt="Behind the scenes 1"
             />
           </figure>
           <figure className="project-figure">
             <img
-              src="/images/behind the scene 2.png"
+              src="./images/behind the scene 2.png"
               alt="Behind the scenes 2"
             />
           </figure>

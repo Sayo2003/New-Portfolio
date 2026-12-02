@@ -157,7 +157,6 @@ function Dora() {
                 ?.scrollIntoView({ behavior: "smooth" });
             }}
           >
-            link to the video
           </a>
           ]
         </p>

@@ -98,17 +98,17 @@ function Screenless() {
 
         <div className="project-screenless-shots">
           <img
-            src="/images/web.png"
+            src="./images/web.png"
             alt="Screenless web timer interface"
             loading="lazy"
           />
           <img
-            src="/images/app 1.png"
+            src="./images/app 1.png"
             alt="Screenless mobile app timer screen"
             loading="lazy"
           />
           <img
-            src="/images/app 2.png"
+            src="./images/app 2.png"
             alt="Screenless mobile app home screen"
             loading="lazy"
           />
@@ -147,7 +147,7 @@ function Screenless() {
 
         <div className="project-video-box">
           <video controls playsInline preload="metadata">
-            <source src="/videos/demo video.mp4" type="video/mp4" />
+            <source src="./videos/demo video.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>

@@ -3,25 +3,25 @@ function About() {
     {
       title: "Visual design",
       description: "Exploring layouts, typography and visual communication.",
-      image: "/images/visual-design.png",
+      image: "./images/visual-design.png",
       alt: "Visual design moodboard and layout exploration",
     },
     {
       title: "Animation",
       description: "Bringing ideas and objects to life through movement.",
-      image: "/images/animation.png",
+      image: "./images/animation.png",
       alt: "3D character animation scene on screen",
     },
     {
       title: "Creative technology",
       description: "Combining technology with creative ideas.",
-      image: "/images/creative-technology.png",
+      image: "./images/creative-technology.png",
       alt: "Interactive projection and creative technology installation",
     },
     {
       title: "Storytelling",
       description: "Communicating ideas through imagery and experiences.",
-      image: "/images/storytelling.png",
+      image: "./images/storytelling.png",
       alt: "Grid of cinematic frames representing visual storytelling",
     },
   ];

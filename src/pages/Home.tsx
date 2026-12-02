@@ -15,7 +15,7 @@ function Home() {
         </div>
 
         <div className="hero-image">
-          <img src="/images/portfolio.png" alt="Portrait of Sayonil" />
+          <img src="./images/portfolio.png" alt="Portrait of Sayonil" />
         </div>
       </section>
 
@@ -27,17 +27,17 @@ function Home() {
 
         <div className="project-grid">
           <a className="project-card" href="#/work">
-            <img src="/images/easypix.png" alt="EasyPix project" />
+            <img src="./images/easypix.png" alt="EasyPix project" />
             <p>BLOG: Click Into the Moment – My Experience Creating an Advertisement</p>
           </a>
 
           <a className="project-card" href="#/work">
-            <img src="/images/screenless.png" alt="Screenless project" />
+            <img src="./images/screenless.png" alt="Screenless project" />
             <p>Screenless – Reduce Screen Time</p>
           </a>
 
           <a className="project-card" href="#/work">
-            <img src="/images/table-tennis.png" alt="Table tennis animation" />
+            <img src="./images/table-tennis.png" alt="Table tennis animation" />
             <p>Table Tennis — A Study of Motion</p>
           </a>
         </div>

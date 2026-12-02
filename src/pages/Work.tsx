@@ -15,7 +15,7 @@ function Work() {
           <Link className="work-card" to="/work/easypix">
             <div className="work-box work-box--easypix">
               <img
-                src="/images/easypix.png"
+                src="./images/easypix.png"
                 alt="EasyPix advertisement project"
               />
             </div>
@@ -27,7 +27,7 @@ function Work() {
           <Link className="work-card" to="/work/screenless">
             <div className="work-box work-box--screenless">
               <img
-                src="/images/screenless.png"
+                src="./images/screenless.png"
                 alt="Screenless app project"
               />
             </div>
@@ -37,7 +37,7 @@ function Work() {
           <Link className="work-card" to="/work/table-tennis">
             <div className="work-box work-box--table-tennis">
               <img
-                src="/images/table-tennis.png"
+                src="./images/table-tennis.png"
                 alt="Table tennis animation"
               />
             </div>
@@ -47,7 +47,7 @@ function Work() {
           <Link className="work-card" to="/work/dora">
             <div className="work-box work-box--dora">
               <img
-                src="/images/dora.png"
+                src="./images/dora.png"
                 alt="DORA dish dryer prototype"
               />
             </div>
