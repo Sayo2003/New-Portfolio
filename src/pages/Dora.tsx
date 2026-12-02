@@ -146,18 +146,7 @@ function Dora() {
           Frames from our video of the prototype show the sequence a user
           follows: loading plates into the drawer, choosing a cycle with the up,
           down and confirm buttons, placing the lid, confirming, watching the
-          blue progress bar fill and seeing the finish message [
-          <a
-            className="project-inline-link"
-            href="#dora-video"
-            onClick={(e) => {
-              e.preventDefault();
-              document
-                .getElementById("dora-video")
-                ?.scrollIntoView({ behavior: "smooth" });
-            }}
-          >
-          </a>
+          blue progress bar fill and seeing the finish message.
         </p>
 
         <div id="dora-video" className="project-video-box--native">
