@@ -1,10 +1,13 @@
 import "./ProjectDetail.css";
 
+// Screenless case study page documenting the 2024 Exposys Data Labs internship project
 function Screenless() {
   return (
     <main className="project-page">
+      {/* Main project title */}
       <h1 className="project-title">Screenless — Reduce Screen Time</h1>
 
+      {/* Project metadata summary (role/discipline, organisation, and year) */}
       <section className="project-section">
         <p className="project-text">
           UI/UX Design · Web Development · Internship Project
@@ -13,6 +16,7 @@ function Screenless() {
         <p className="project-text">Internship: 2024</p>
       </section>
 
+      {/* Section 01: High-level summary and goals of the screen-time reminder app */}
       <section className="project-section">
         <h2 className="project-underline-heading">01. Project Overview</h2>
         <p className="project-text">
@@ -30,6 +34,7 @@ function Screenless() {
         </p>
       </section>
 
+      {/* Section 02: Core concept behind voice-driven interval reminders */}
       <section className="project-section">
         <h2 className="project-underline-heading">02. The Concept</h2>
         <p className="project-text">
@@ -44,7 +49,9 @@ function Screenless() {
         </p>
       </section>
 
+      {/* Section 03: Four-stage workflow covering Research, Design, Development, and Testing */}
       <section className="project-section">
+        {/* `&amp;` renders an ampersand safely inside JSX */}
         <h2 className="project-underline-heading">03. Research &amp; Development</h2>
         <p className="project-text">
           The project was divided into four main stages:
@@ -78,6 +85,7 @@ function Screenless() {
         </p>
       </section>
 
+      {/* Section 04: Key features and screenshots of web and mobile app interfaces */}
       <section className="project-section">
         <h2 className="project-underline-heading">04. The Application</h2>
         <p className="project-text">
@@ -96,6 +104,7 @@ function Screenless() {
           The application was also made available through a mobile app format.
         </p>
 
+        {/* Lazy-loaded screenshots of the web timer and mobile app views using relative paths */}
         <div className="project-screenless-shots">
           <img
             src="./images/web.png"
@@ -115,6 +124,7 @@ function Screenless() {
         </div>
       </section>
 
+      {/* Section 05: Usability findings and overall internship outcome */}
       <section className="project-section">
         <h2 className="project-underline-heading">05. Project Outcome</h2>
         <p className="project-text">
@@ -131,6 +141,7 @@ function Screenless() {
         </p>
       </section>
 
+      {/* Section 06: Tech stack and supporting tools used during the internship */}
       <section className="project-section">
         <h2 className="project-underline-heading">06. Technologies &amp; Tools</h2>
         <p className="project-text">
@@ -141,10 +152,12 @@ function Screenless() {
         </p>
       </section>
 
+      {/* Section 07: Walkthrough video demonstrating timer and voice alerts */}
       <section className="project-section">
         <h2 className="project-underline-heading">07. Demonstration</h2>
         <p className="project-text">See Screenless in action.</p>
 
+        {/* `preload="metadata"` fetches video dimensions/duration first without pre-downloading the full file */}
         <div className="project-video-box">
           <video controls playsInline preload="metadata">
             <source src="./videos/demo video.mp4" type="video/mp4" />
@@ -158,10 +171,12 @@ function Screenless() {
         </p>
       </section>
 
+      {/* Section 08: Repository link and personal learning reflection */}
       <section className="project-section">
         <h2 className="project-underline-heading">08. Source Code</h2>
         <p className="project-text">Interested in the technical implementation?</p>
         <p className="project-text">
+          {/* Opens GitHub repository in a new tab with noopener noreferrer for security */}
           <a
             className="project-inline-link"
             href="https://github.com/Sayo2003/Screenless-Application/tree/main"
@@ -183,4 +198,5 @@ function Screenless() {
   );
 }
 
+// Export Screenless component for routing in the portfolio app
 export default Screenless;

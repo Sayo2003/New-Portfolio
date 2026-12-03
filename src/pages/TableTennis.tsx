@@ -1,15 +1,19 @@
 import "./ProjectDetail.css";
 
+// TableTennis case study page showcasing the Autodesk Maya 3D modelling and animation project
 function TableTennis() {
+  // Base path from Vite ("./" or "/New-Portfolio/") so assets resolve properly on GitHub Pages
   const base = import.meta.env.BASE_URL;
 
   return (
     <main className="project-page">
+      {/* Project title and discipline/tool metadata subtitle */}
       <h1 className="project-title">Table Tennis — A Study of Motion</h1>
       <p className="project-subtitle-small">
         3D Modelling · Character/Object Animation · Autodesk Maya
       </p>
 
+      {/* Main rendered hero image; `encodeURI` safely encodes spaces in file paths */}
       <div className="project-hero-media">
         <img
           src={encodeURI(`${base}images/motion.png`)}
@@ -17,6 +21,7 @@ function TableTennis() {
         />
       </div>
 
+      {/* Section 01: Project summary and focus on timing, spacing, and bounce physics */}
       <section className="project-section">
         <h2 className="project-section-heading">01.Project Overview</h2>
         <p className="project-text">
@@ -31,6 +36,7 @@ function TableTennis() {
         </p>
       </section>
 
+      {/* Section 02: 3D scene construction, materials, and viewport/wireframe captures */}
       <section className="project-section">
         <h2 className="project-section-heading">02.Scene Modelling</h2>
         <p className="project-text">
@@ -40,6 +46,7 @@ function TableTennis() {
           appearance.
         </p>
 
+        {/* Two-column viewport screenshots lazy-loaded below the fold */}
         <div className="project-two-col-images">
           <img
             src={encodeURI(`${base}images/model 1.png`)}
@@ -54,6 +61,7 @@ function TableTennis() {
         </div>
       </section>
 
+      {/* Section 03: Keyframing, easing/arcs, 720-frame / 24 fps timing, and Graph Editor curves */}
       <section className="project-section">
         <h2 className="project-section-heading">03.Animation Process</h2>
         <p className="project-text">
@@ -69,6 +77,7 @@ function TableTennis() {
           and 24 fps.
         </p>
 
+        {/* Maya Graph Editor screenshot showing motion curves for the ball */}
         <div className="project-graph-media">
           <img
             src={encodeURI(`${base}images/graph.png`)}
@@ -78,6 +87,7 @@ function TableTennis() {
         </div>
       </section>
 
+      {/* Section 04: Final rendered 30-second (720 frames @ 24 fps) animation sequence */}
       <section className="project-section">
         <h2 className="project-section-heading">04.Final Animation</h2>
         <p className="project-text">
@@ -85,6 +95,7 @@ function TableTennis() {
           lighting and animation work in a rendered table-tennis sequence.
         </p>
 
+        {/* `preload="metadata"` avoids downloading the full MP4 until playback begins */}
         <div className="project-video-box">
           <video controls playsInline preload="metadata">
             <source
@@ -99,4 +110,5 @@ function TableTennis() {
   );
 }
 
+// Export TableTennis component for routing in the portfolio app
 export default TableTennis;

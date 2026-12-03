@@ -8,6 +8,7 @@ import {
 } from "react-router-dom";
 import { useEffect } from "react";
 
+// Portfolio page components
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Education from "./pages/Education";
@@ -17,11 +18,15 @@ import Screenless from "./pages/Screenless";
 import TableTennis from "./pages/TableTennis";
 import Dora from "./pages/Dora";
 
+// Inner layout and routing component placed inside <HashRouter> so router hooks work
 function AppContent() {
   const location = useLocation();
   const navigate = useNavigate();
 
+  // Runs whenever the active route or navigation state changes
   useEffect(() => {
+    // If navigating back to Home with `scrollToContact` state, wait briefly for Home to mount
+    // before smoothly scrolling to the `#contact` banner section
     if (location.state?.scrollToContact && location.pathname === "/") {
       const timer = window.setTimeout(() => {
         document.getElementById("contact")?.scrollIntoView({
@@ -29,14 +34,17 @@ function AppContent() {
         });
       }, 200);
 
+      // Clean up the timeout if the user navigates away before 200ms elapses
       return () => window.clearTimeout(timer);
     }
 
+    // Reset scroll position to the top when entering any subpage
     if (location.pathname !== "/") {
       window.scrollTo(0, 0);
     }
   }, [location]);
 
+  // Scrolls directly to `#contact` if already on Home, or routes to `/` with scroll state first
   const handleContactClick = () => {
     const contactSection = document.getElementById("contact");
 
@@ -52,6 +60,7 @@ function AppContent() {
 
   return (
     <div className="portfolio">
+      {/* Persistent top navigation bar across all routes */}
       <header className="navbar">
         <Link className="logo" to="/">SAYONIL DASPODDAR</Link>
 
@@ -60,6 +69,7 @@ function AppContent() {
           <Link to="/about">ABOUT</Link>
           <Link to="/education">EDUCATION</Link>
           <Link to="/work">WORK</Link>
+          {/* Prevent default anchor jump so React Router / smooth scroll handles the action */}
           <a
             href="#contact"
             onClick={(e) => {
@@ -72,6 +82,7 @@ function AppContent() {
         </nav>
       </header>
 
+      {/* Route table mapping URL paths to their corresponding page components */}
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -85,6 +96,7 @@ function AppContent() {
 
       <hr className="footer-divider" />
 
+      {/* Persistent footer with direct email, LinkedIn profile, and copyright */}
       <footer className="footer">
         <div className="footer-contact">
           <h2>Contact Me</h2>
@@ -98,6 +110,7 @@ function AppContent() {
 
           <p>
             LinkedIn:{" "}
+            {/* Opens LinkedIn in a new tab with noopener noreferrer for security */}
             <a
               className="linkedin-link"
               href="https://www.linkedin.com/in/sayonil-daspoddar-371537252/"
@@ -117,6 +130,7 @@ function AppContent() {
   );
 }
 
+// Root component wrapping the app in HashRouter for GitHub Pages subpath hosting
 function App() {
   return (
     <HashRouter>
@@ -125,4 +139,5 @@ function App() {
   );
 }
 
+// Export App as the root component mounted in main.tsx
 export default App;

@@ -1,3 +1,4 @@
+/* Starter counter button styling (likely left over from the initial Vite template) */
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -17,6 +18,7 @@
   }
 }
 
+/* Layered 3D-tilted hero artwork container (Vite starter template styles) */
 .hero {
   position: relative;
 
@@ -38,6 +40,7 @@
     position: absolute;
   }
 
+  /* Tilted framework badge layer above the base artwork */
   .framework {
     z-index: 1;
     top: 34px;
@@ -46,6 +49,7 @@
       scale(1.4);
   }
 
+  /* Tilted Vite badge layer positioned lower in the 3D stack */
   .vite {
     z-index: 0;
     top: 107px;
@@ -56,6 +60,7 @@
   }
 }
 
+/* Centered flex column wrapper for template layout content */
 #center {
   display: flex;
   flex-direction: column;
@@ -70,6 +75,7 @@
   }
 }
 
+/* Split two-column "next steps" panel (Vite starter template styles) */
 #next-steps {
   display: flex;
   border-top: 1px solid var(--border);
@@ -95,6 +101,7 @@
   }
 }
 
+/* Divider border between columns; switches to a bottom border on tablet/mobile */
 #docs {
   border-right: 1px solid var(--border);
 
@@ -104,6 +111,7 @@
   }
 }
 
+/* Horizontal link pill list inside #next-steps; wraps into a 2-column grid at <= 1024px */
 #next-steps ul {
   list-style: none;
   padding: 0;
@@ -153,6 +161,7 @@
   }
 }
 
+/* Horizontal rule spacer section */
 #spacer {
   height: 88px;
   border-top: 1px solid var(--border);
@@ -161,6 +170,7 @@
   }
 }
 
+/* Full-width line with left and right border triangles */
 .ticks {
   position: relative;
   width: 100%;
@@ -182,6 +192,8 @@
     border-right-color: var(--border);
   }
 }
+
+/* Education page container: warm off-white surface, slate-charcoal text, and generous vertical spacing */
 .education-page {
   background-color: #F5F3EE;
   color: #26343B;
@@ -190,11 +202,13 @@
   padding: 96px 64px 180px;
 }
 
+/* Top hero block introducing academic background */
 .education-hero {
   max-width: 560px;
   margin-bottom: 120px;
 }
 
+/* Small uppercase label above the main Education heading */
 .education-eyebrow {
   display: block;
   font-size: 0.7rem;
@@ -203,6 +217,7 @@
   margin-bottom: 18px;
 }
 
+/* Page title with fluid responsive sizing */
 .education-hero h1 {
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(2.4rem, 4vw, 3.25rem);
@@ -211,6 +226,7 @@
   margin: 0 0 20px;
 }
 
+/* Introductory paragraph under the main heading */
 .education-intro {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.05rem;
@@ -218,6 +234,7 @@
   margin: 0;
 }
 
+/* Vertical stack of education entries with wide spacing between milestones */
 .education-list {
   display: flex;
   flex-direction: column;
@@ -225,11 +242,13 @@
   max-width: 440px;
 }
 
+/* Flex column wrapper for each individual qualification item */
 .education-entry {
   display: flex;
   flex-direction: column;
 }
 
+/* Degree or school level label */
 .education-qualification {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 0.95rem;
@@ -237,6 +256,7 @@
   margin: 0 0 8px;
 }
 
+/* University or school name */
 .education-institution {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.4rem;
@@ -245,6 +265,7 @@
   margin: 0 0 8px;
 }
 
+/* Date range and location lines */
 .education-meta {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 0.95rem;
@@ -252,6 +273,7 @@
   margin: 0 0 2px;
 }
 
+/* Mobile breakpoint: reduce outer padding and tighten vertical gaps */
 @media (max-width: 768px) {
   .education-page {
     padding: 48px 24px 100px;

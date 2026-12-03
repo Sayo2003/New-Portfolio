@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
 import "./Work.css";
 
+// Work page component showcasing the portfolio project archive and professional experience
 function Work() {
   return (
     <main className="work-page">
+      {/* Projects Section: 2-column grid linking to individual project case study routes */}
       <section className="work-projects">
         <h1 className="work-heading-upper">PROJECTS</h1>
         <p className="work-intro">
@@ -11,6 +13,7 @@ function Work() {
           storytelling.
         </p>
 
+        {/* Project cards using React Router <Link> for client-side navigation without page reloads */}
         <div className="work-grid">
           <Link className="work-card" to="/work/easypix">
             <div className="work-box work-box--easypix">
@@ -59,27 +62,29 @@ function Work() {
         </div>
       </section>
 
+      {/* Experience Section: Internship history, responsibilities, tools, and summary */}
       <section className="work-experience">
         <p className="work-eyebrow">PROFESSIONAL EXPERIENCE</p>
         <h2 className="work-experience-title">My Experience</h2>
 
+        {/* Role header block with dates, location, and external Google Drive certificate link */}
         <div className="work-exp-group">
           <p className="work-exp-line">UI/UX Designer</p>
           <p className="work-exp-line">ExpoysysDataLabs</p>
           <p className="work-exp-line">August 2024 – October 2024</p>
           <p className="work-exp-line">Karnataka, India</p>
+          {/* Opens certificate in a new tab; `rel="noopener noreferrer"` prevents tab-nabbing */}
           <a
-          
             className="work-cert-link"
             href="https://drive.google.com/file/d/1oYlfqgsZKEmsLZ7Yh1Lk9lcL0uUZZ_eD/view"
             target="_blank"
             rel="noopener noreferrer"
           >
             VIEW CERTIFICATE
-      
           </a>
         </div>
 
+        {/* High-level summary of the internship role */}
         <div className="work-exp-group">
           <h3 className="work-exp-sub">Role Overview</h3>
           <p className="work-exp-line">
@@ -89,6 +94,7 @@ function Work() {
           </p>
         </div>
 
+        {/* Bulleted list of key deliverables and tasks */}
         <div className="work-exp-group">
           <h3 className="work-exp-sub">Responsibilities</h3>
           <ul className="work-exp-bullets">
@@ -104,6 +110,7 @@ function Work() {
           </ul>
         </div>
 
+        {/* Tools and platforms used during the internship */}
         <div className="work-exp-group">
           <h3 className="work-exp-sub">Tools &amp; Development</h3>
           <p className="work-exp-line">
@@ -116,6 +123,7 @@ function Work() {
           </p>
         </div>
 
+        {/* Closing takeaway from the internship */}
         <div className="work-exp-group">
           <h3 className="work-exp-sub">Experience Summary</h3>
           <p className="work-exp-line">
@@ -129,4 +137,5 @@ function Work() {
   );
 }
 
+// Export Work component for routing in App.tsx
 export default Work;

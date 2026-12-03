@@ -1,6 +1,9 @@
 import "./ProjectDetail.css";
 
+// EasyPix case study / blog page documenting the 35mm film camera advertisement project
 function EasyPix() {
+  // Top row of 4 analogue photographs rendered in the Section 07 gallery
+  // Relative paths ("./images/...") ensure images resolve cleanly on GitHub Pages
   const galleryRowOne = [
     { src: "./images/image 7.png", alt: "Analogue photograph 1 by EasyPix" },
     { src: "./images/image 8.png", alt: "Analogue photograph 2 by EasyPix" },
@@ -8,6 +11,7 @@ function EasyPix() {
     { src: "./images/image 10.png", alt: "Analogue photograph 4 by EasyPix" },
   ];
 
+  // Bottom row of 3 analogue photographs rendered in the Section 07 gallery
   const galleryRowTwo = [
     { src: "./images/image 11.png", alt: "Analogue photograph 5 by EasyPix" },
     { src: "./images/image 12.png", alt: "Analogue photograph 6 by EasyPix" },
@@ -16,14 +20,17 @@ function EasyPix() {
 
   return (
     <main className="project-page">
+      {/* Main blog/project headline */}
       <h1 className="project-title">
         Blog: Click Into the Moment – My Experience Creating an Advertisement
       </h1>
 
+      {/* Featured hero product image of the EasyPix 35mm camera */}
       <div className="project-hero-media">
         <img src="./images/camera.png" alt="EasyPix 35mm film camera" />
       </div>
 
+      {/* Section 01: Project overview, narrative premise, and initial expectations */}
       <section className="project-section">
         <h2 className="project-heading">1.Introduction</h2>
         <p className="project-text">
@@ -58,6 +65,7 @@ function EasyPix() {
         </p>
       </section>
 
+      {/* Section 02: Ideation, Limerick filming locations, and creative direction */}
       <section className="project-section">
         <h2 className="project-heading">2. Developing the Concept and Story</h2>
         <p className="project-text">
@@ -118,9 +126,11 @@ function EasyPix() {
         </p>
       </section>
 
+      {/* Section 03: Individual contributions — storyboarding, panel cropping, camera work, and acting */}
       <section className="project-section">
         <h2 className="project-heading">3. My Role and Contribution</h2>
 
+        {/* Two-column layout comparing both pages of the hand-drawn storyboard */}
         <div className="project-two-col">
           <figure className="project-figure">
             <img src="./images/first page.png" alt="Storyboard First Page" />
@@ -142,6 +152,7 @@ function EasyPix() {
           for the storyboard as you can see in my art file.
         </p>
 
+        {/* Full-width screenshot showing the panel-cropping workflow */}
         <figure className="project-figure project-figure--wide">
           <img src="./images/image editor.png" alt="Image Editor screenshot" />
           <figcaption className="project-caption">Image Editor</figcaption>
@@ -149,6 +160,7 @@ function EasyPix() {
 
         <p className="project-text">
           I also split the panels using the website called{" "}
+          {/* External link opens safely in a new tab with noopener noreferrer */}
           <a
             className="project-inline-link"
             href="https://imageresizer.com/crop-image/editor"
@@ -185,6 +197,7 @@ function EasyPix() {
         </p>
       </section>
 
+      {/* Section 04: On-location filming setup, shot types, and behind-the-scenes photos */}
       <section className="project-section">
         <h2 className="project-heading">4. The Filming Experience</h2>
         <p className="project-text">
@@ -212,6 +225,7 @@ function EasyPix() {
           were happy that it conveyed the emotion we wanted.
         </p>
 
+        {/* Two-column behind-the-scenes photo pair with a shared left-aligned caption below */}
         <div className="project-two-col">
           <figure className="project-figure">
             <img
@@ -229,6 +243,7 @@ function EasyPix() {
         <p className="project-caption project-caption--left">Behind the scenes</p>
       </section>
 
+      {/* Section 05: Production obstacles (overcast weather and expired 35mm film) */}
       <section className="project-section">
         <h2 className="project-heading">5. Challenges We Faced</h2>
         <p className="project-text">
@@ -257,6 +272,7 @@ function EasyPix() {
         </p>
       </section>
 
+      {/* Section 06: Key takeaways on teamwork, adaptability, and visual storytelling */}
       <section className="project-section">
         <h2 className="project-heading">6. What I Learned From the Experience</h2>
         <p className="project-text">
@@ -280,9 +296,11 @@ function EasyPix() {
         </p>
       </section>
 
+      {/* Section 07: Final analogue photo gallery (4-column + 3-column rows) and reflection */}
       <section className="project-section">
         <h2 className="project-heading">7. Conclusion</h2>
 
+        {/* Top row: 4-column photo grid mapped from `galleryRowOne` */}
         <div className="project-gallery-4">
           {galleryRowOne.map((photo) => (
             <div className="project-gallery-item" key={photo.src}>
@@ -291,6 +309,7 @@ function EasyPix() {
           ))}
         </div>
 
+        {/* Bottom row: 3-column photo grid mapped from `galleryRowTwo` */}
         <div className="project-gallery-3">
           {galleryRowTwo.map((photo) => (
             <div className="project-gallery-item" key={photo.src}>
@@ -332,4 +351,5 @@ function EasyPix() {
   );
 }
 
+// Export EasyPix component so it can be rendered in the application router
 export default EasyPix;

@@ -1,20 +1,27 @@
 import { useState } from "react";
 import "./ProjectDetail.css";
 
+// TypeScript interface defining the props accepted by the SmartImg helper component
 interface SmartImgProps {
-  variants: string[];
-  alt: string;
-  lazy?: boolean;
+  variants: string[]; // List of possible filename variations (e.g., different capitalization)
+  alt: string; // Accessible alternative text describing the image
+  lazy?: boolean; // Optional flag to control lazy vs. eager image loading (defaults to true)
 }
 
+// Helper component that automatically tries multiple filename/extension combinations
+// until it finds one that loads without a 404 error (useful on case-sensitive servers like GitHub Pages)
 function SmartImg({ variants, alt, lazy = true }: SmartImgProps) {
+  // Base path configured in Vite ("./" or "/New-Portfolio/") so assets resolve properly in production
   const base = import.meta.env.BASE_URL;
   const exts = [".png", ".jpg", ".jpeg", ".webp", ".PNG", ".JPG", ".JPEG"];
+  // Track which candidate URL index is currently being tested
   const [idx, setIdx] = useState(0);
 
+  // Build an ordered list of all candidate image URLs by combining each name variant with each extension
   const candidates: string[] = [];
   for (const name of variants) {
     for (const ext of exts) {
+      // encodeURI handles spaces in filenames (e.g., "White foam.png" -> "White%20foam.png")
       candidates.push(encodeURI(`${base}images/${name}${ext}`));
     }
   }
@@ -24,6 +31,7 @@ function SmartImg({ variants, alt, lazy = true }: SmartImgProps) {
       src={candidates[idx]}
       alt={alt}
       loading={lazy ? "lazy" : "eager"}
+      // If the current URL fails to load, advance to the next candidate in the array
       onError={() => {
         if (idx + 1 < candidates.length) {
           setIdx(idx + 1);
@@ -33,9 +41,11 @@ function SmartImg({ variants, alt, lazy = true }: SmartImgProps) {
   );
 }
 
+// DORA project case study page component
 function Dora() {
   const base = import.meta.env.BASE_URL;
 
+  // Array of prototype figures and sketches rendered in Section 02's image grid
   const figures = [
     {
       variants: ["White foam", "white foam"],
@@ -83,11 +93,13 @@ function Dora() {
 
   return (
     <main className="project-page">
+      {/* Main project title */}
       <h1 className="project-title">
         DORA (Dish organization and rapid air-drying): a dish dryer that dries a
         few dishes in about 5–10 minutes.
       </h1>
 
+      {/* Hero prototype image loaded eagerly (`lazy={false}`) since it appears above the fold */}
       <div className="project-dora-hero">
         <SmartImg
           variants={["dora", "Dora", "DORA"]}
@@ -96,6 +108,7 @@ function Dora() {
         />
       </div>
 
+      {/* Section 01: Project background and team context */}
       <section className="project-section">
         <h2 className="project-section-heading">01.Introduction</h2>
         <p className="project-text">
@@ -106,6 +119,7 @@ function Dora() {
         </p>
       </section>
 
+      {/* Section 02: Problem statement, user scenario, and prototype process gallery */}
       <section className="project-section">
         <h2 className="project-section-heading">
           02.Design Explorations and Prototyping
@@ -128,6 +142,7 @@ function Dora() {
           the dryer runs, and is told clearly when the dishes are finished.
         </p>
 
+        {/* Responsive grid rendering all 7 prototype figures from the `figures` array */}
         <div className="project-dora-grid">
           {figures.map((fig) => (
             <figure key={fig.caption} className="project-dora-figure">
@@ -138,6 +153,7 @@ function Dora() {
         </div>
       </section>
 
+      {/* Section 03: Interaction walkthrough description and embedded demo video */}
       <section className="project-section">
         <h2 className="project-section-heading">
           03.Walkthrough of the Interaction
@@ -149,6 +165,7 @@ function Dora() {
           blue progress bar fill and seeing the finish message.
         </p>
 
+        {/* Native HTML5 video player using `import.meta.env.BASE_URL` for GitHub Pages compatibility */}
         <div id="dora-video" className="project-video-box--native">
           <video controls playsInline preload="auto">
             <source
@@ -163,4 +180,5 @@ function Dora() {
   );
 }
 
+// Export the Dora component for use in the main router
 export default Dora;

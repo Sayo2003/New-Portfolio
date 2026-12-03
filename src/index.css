@@ -1,24 +1,29 @@
+/* Global reset: note that `*` is normally used here; `-` is an invalid selector and will be ignored by browsers */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Enables smooth scrolling for anchor links and `scrollIntoView` calls */
 html {
   scroll-behavior: smooth;
 }
 
+/* Base page canvas: warm off-white surface, dark ink text, and Georgia serif typography */
 body {
   background: #f5f3ee;
   color: #171717;
   font-family: Georgia, "Times New Roman", serif;
 }
 
+/* Inherit parent text color and remove default underlines on links */
 a {
   color: inherit;
   text-decoration: none;
 }
 
+/* Outer app wrapper preventing horizontal overflow */
 .portfolio {
   width: 100%;
   overflow: hidden;
@@ -26,6 +31,7 @@ a {
 
 /* Navigation */
 
+/* Persistent top bar with horizontal flex alignment and subtle bottom divider */
 .navbar {
   min-height: 58px;
   padding: 0 3.3%;
@@ -35,11 +41,13 @@ a {
   border-bottom: 1px solid #e3e0da;
 }
 
+/* Brand/name mark on the left side of the navbar */
 .logo {
   font-size: 12px;
   font-weight: bold;
 }
 
+/* Horizontal list of primary navigation links */
 .navbar nav {
   display: flex;
   align-items: center;
@@ -52,6 +60,7 @@ a {
   transition: opacity 0.2s ease;
 }
 
+/* Subtle opacity fade on hover for nav links and section header links */
 .navbar nav a:hover,
 .section-heading a:hover {
   opacity: 0.6;
@@ -59,6 +68,7 @@ a {
 
 /* Hero */
 
+/* Two-column landing hero aligning intro text on the left and portrait on the right */
 .hero {
   min-height: 310px;
   padding: 45px 3.3% 30px;
@@ -68,11 +78,13 @@ a {
   gap: 40px;
 }
 
+/* Left text column capped at 570px wide */
 .hero-content {
   flex: 1;
   max-width: 570px;
 }
 
+/* Small bold category/role label above main headings */
 .eyebrow {
   display: block;
   font-size: 11px;
@@ -80,6 +92,7 @@ a {
   margin-bottom: 15px;
 }
 
+/* Fluid responsive hero headline */
 .hero h1 {
   font-size: clamp(26px, 3vw, 36px);
   line-height: 1.15;
@@ -87,6 +100,7 @@ a {
   font-weight: normal;
 }
 
+/* Supporting hero bio copy */
 .hero p {
   max-width: 390px;
   font-size: 16px;
@@ -94,6 +108,7 @@ a {
   margin-bottom: 22px;
 }
 
+/* Right-hand portrait container anchoring the image to its bottom edge */
 .hero-image {
   width: 32%;
   max-width: 310px;
@@ -112,6 +127,7 @@ a {
 
 /* Buttons */
 
+/* Primary dark slate call-to-action button used across Home sections */
 .button {
   display: inline-block;
   background: #26343b;
@@ -127,10 +143,12 @@ a {
 
 /* Selected Work */
 
+/* Homepage featured projects section wrapper */
 .selected-work {
   padding: 0 2.7% 22px;
 }
 
+/* Header row pairing section title on the left with "view all projects >" on the right */
 .section-heading {
   display: flex;
   justify-content: space-between;
@@ -147,6 +165,7 @@ a {
   font-size: 14px;
 }
 
+/* Three-column grid of featured project cards on desktop */
 .project-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -158,6 +177,7 @@ a {
   text-align: center;
 }
 
+/* Uniform 1.65:1 thumbnail frame with black letterbox background */
 .project-card img {
   width: 100%;
   aspect-ratio: 1.65 / 1;
@@ -171,6 +191,7 @@ a {
   opacity: 0.8;
 }
 
+/* Centered project caption beneath each thumbnail */
 .project-card p {
   font-size: 10px;
   line-height: 1.3;
@@ -180,6 +201,7 @@ a {
 
 /* About Preview */
 
+/* Homepage short bio teaser section */
 .about-preview {
   padding: 0 3.3% 52px;
 }
@@ -196,6 +218,7 @@ a {
 
 /* Contact Banner */
 
+/* Full-width mid-grey call-to-action banner targeted by `#contact` smooth scroll */
 .contact-banner {
   min-height: 500px;
   background: #d9d9d9;
@@ -213,6 +236,7 @@ a {
   font-weight: normal;
 }
 
+/* Large fluid display heading ("Let's Talk") */
 .contact-banner h2 {
   font-size: clamp(48px, 7vw, 76px);
   font-weight: normal;
@@ -224,6 +248,7 @@ a {
 
 /* Footer */
 
+/* Thin horizontal divider separating page content from the persistent footer */
 .footer-divider {
   border: 0;
   border-top: 1px solid #e3e0da;
@@ -231,6 +256,7 @@ a {
   margin: 0;
 }
 
+/* Footer contact details block */
 .footer-contact {
   padding: 16px 2.7% 10px;
 }
@@ -250,11 +276,13 @@ a {
   text-decoration: none;
 }
 
+/* Underlined accent styling specifically for the LinkedIn profile link */
 .footer-contact .linkedin-link {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
+/* Bottom copyright bar */
 .copyright {
   background: #d9d9d9;
   text-align: center;
@@ -264,6 +292,7 @@ a {
 
 /* About Page */
 
+/* Centered container for the About page with slate-charcoal text */
 .about-page {
   background-color: #F5F3EE;
   color: #26343B;
@@ -287,6 +316,7 @@ a {
   margin: 0 0 18px;
 }
 
+/* Constrained reading column for introductory paragraphs */
 .about-intro-copy {
   max-width: 780px;
   font-family: Georgia, "Times New Roman", serif;
@@ -298,6 +328,7 @@ a {
   margin: 0 0 24px;
 }
 
+/* Semi-transparent horizontal rule between About intro and numbered sections */
 .about-divider {
   border: 0;
   border-top: 1px solid rgba(38, 52, 59, 0.25);
@@ -308,6 +339,7 @@ a {
   margin-top: 56px;
 }
 
+/* Numbered section titles ("01 What Intrest's me", etc.) */
 .about-section-number {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.35rem;
@@ -323,12 +355,14 @@ a {
   margin: 0 0 36px;
 }
 
+/* 2x2 grid of creative interest cards */
 .interests-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 44px 72px;
 }
 
+/* 16:10 image frame with sage-grey placeholder background */
 .interest-image-frame {
   width: 100%;
   aspect-ratio: 16 / 10;
@@ -361,6 +395,7 @@ a {
   margin: 0;
 }
 
+/* Indented list of clubs and extracurricular activities */
 .clubs-list {
   margin-top: 20px;
   padding-left: 20px;
@@ -377,6 +412,7 @@ a {
   margin: 0 0 4px;
 }
 
+/* Indented metadata lines nested under each club title */
 .club-role,
 .club-description,
 .club-period {
@@ -398,6 +434,7 @@ a {
 
 /* Education Page */
 
+/* Centered container for the Education page */
 .education-page {
   background-color: #F5F3EE;
   color: #26343B;
@@ -434,6 +471,7 @@ a {
   margin: 0;
 }
 
+/* Vertical column of academic entries with generous spacing */
 .education-list {
   display: flex;
   flex-direction: column;
@@ -470,7 +508,9 @@ a {
 
 /* Mobile Layout */
 
+/* Responsive adjustments for tablets and phones (<= 768px) */
 @media (max-width: 768px) {
+  /* Stack logo above wrapped nav links */
   .navbar {
     padding: 16px 5%;
     align-items: flex-start;
@@ -484,6 +524,7 @@ a {
     gap: 16px;
   }
 
+  /* Stack hero text above full-width portrait */
   .hero {
     padding: 35px 5%;
     flex-direction: column;
@@ -510,6 +551,7 @@ a {
     font-size: 22px;
   }
 
+  /* Collapse 3-column homepage project grid into 1 column */
   .project-grid {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -536,6 +578,7 @@ a {
     padding: 36px 20px 72px;
   }
 
+  /* Collapse 2-column About interests grid into 1 column */
   .interests-grid {
     grid-template-columns: 1fr;
     gap: 32px;

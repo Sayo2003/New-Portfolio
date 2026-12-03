@@ -1,3 +1,4 @@
+/* Shared container for project detail pages: warm off-white surface, centered max width, and page padding */
 .project-page {
   background-color: #f5f3ee;
   color: #171717;
@@ -6,6 +7,7 @@
   padding: 68px 72px 110px;
 }
 
+/* Main editorial title using responsive clamp sizing */
 .project-title {
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(22px, 2.3vw, 30px);
@@ -14,6 +16,7 @@
   margin: 0 0 36px;
 }
 
+/* Hero image container (note: later definition below overrides max-width to 760px and margin-bottom to 28px) */
 .project-hero-media {
   width: 100%;
   max-width: 340px;
@@ -26,11 +29,13 @@
   display: block;
 }
 
+/* Content section wrapper constraining reading width */
 .project-section {
   max-width: 1120px;
   margin-bottom: 34px;
 }
 
+/* Bold subheading used in structured project sections */
 .project-heading {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 15px;
@@ -39,6 +44,7 @@
   margin: 0 0 6px;
 }
 
+/* Body copy styling */
 .project-text {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 14px;
@@ -46,12 +52,14 @@
   margin: 0 0 8px;
 }
 
+/* Inline text links with subtle underline offset */
 .project-inline-link {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
+/* Two-column side-by-side figure layout */
 .project-two-col {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 260px));
@@ -63,6 +71,7 @@
   margin: 0;
 }
 
+/* Crops standard figure images to a uniform 4:3 frame */
 .project-figure img {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -70,6 +79,7 @@
   display: block;
 }
 
+/* Narrower single-figure variant that preserves natural image aspect ratio */
 .project-figure--wide {
   max-width: 280px;
   margin: 22px 0 24px;
@@ -80,6 +90,7 @@
   height: auto;
 }
 
+/* Centered small caption beneath figures */
 .project-caption {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 11px;
@@ -88,12 +99,14 @@
   margin-top: 8px;
 }
 
+/* Left-aligned caption variant pulled slightly closer to a preceding two-column grid */
 .project-caption--left {
   text-align: left;
   margin-top: -12px;
   margin-bottom: 20px;
 }
 
+/* Top gallery row: 4 equal columns on desktop */
 .project-gallery-4 {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -101,6 +114,7 @@
   margin: 22px 0 18px;
 }
 
+/* Bottom gallery row: up to 3 columns within an 820px max width */
 .project-gallery-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -109,6 +123,7 @@
   margin: 0 0 18px;
 }
 
+/* Individual widescreen gallery tile with placeholder background while loading */
 .project-gallery-item {
   aspect-ratio: 16 / 10;
   overflow: hidden;
@@ -122,6 +137,7 @@
   display: block;
 }
 
+/* Caption label below photo galleries */
 .project-gallery-label {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 11px;
@@ -129,6 +145,7 @@
   margin: 0 0 22px;
 }
 
+/* Tablet breakpoint: collapse 4-column and 3-column galleries into 2 columns */
 @media (max-width: 900px) {
   .project-gallery-4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -140,6 +157,7 @@
   }
 }
 
+/* Mobile breakpoint: tighten page padding and stack grids into a single column */
 @media (max-width: 768px) {
   .project-page {
     padding: 40px 24px 80px;
@@ -157,6 +175,8 @@
     max-width: 100%;
   }
 }
+
+/* Underlined subheading used in Screenless section blocks */
 .project-underline-heading {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 14px;
@@ -166,6 +186,7 @@
   margin: 0 0 8px;
 }
 
+/* Bold sub-label above lists or subsections */
 .project-sublabel {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 13px;
@@ -173,6 +194,7 @@
   margin: 8px 0 2px;
 }
 
+/* Indented bullet/numbered list styling */
 .project-list {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 14px;
@@ -181,6 +203,7 @@
   padding-left: 22px;
 }
 
+/* Flex container for Screenless UI/prototype screenshots */
 .project-screenless-shots {
   display: flex;
   flex-wrap: wrap;
@@ -189,6 +212,7 @@
   margin: 20px 0 26px;
 }
 
+/* Fixed-height thumbnails keeping aspect ratio intact */
 .project-screenless-shots img {
   height: 220px;
   width: auto;
@@ -197,6 +221,7 @@
   display: block;
 }
 
+/* Standard video wrapper capped at 640px wide */
 .project-video-box {
   width: 100%;
   max-width: 640px;
@@ -210,6 +235,7 @@
   background-color: #171717;
 }
 
+/* Stack Screenless screenshots vertically on small screens */
 @media (max-width: 768px) {
   .project-screenless-shots {
     flex-direction: column;
@@ -222,6 +248,8 @@
     max-width: 300px;
   }
 }
+
+/* Small muted subtitle pulled upward below a title/heading */
 .project-subtitle-small {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 11px;
@@ -229,6 +257,7 @@
   margin: -18px 0 18px;
 }
 
+/* Larger section heading (22px) used in DORA and motion study sections */
 .project-section-heading {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 22px;
@@ -237,6 +266,7 @@
   margin: 0 0 8px;
 }
 
+/* Overrides earlier .project-hero-media rules with a wider 760px cap */
 .project-hero-media {
   width: 100%;
   max-width: 760px;
@@ -249,6 +279,7 @@
   display: block;
 }
 
+/* Two-column image grid preserving natural image heights */
 .project-two-col-images {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -265,6 +296,7 @@
   object-fit: cover;
 }
 
+/* Container for charts/graphs up to 520px wide */
 .project-graph-media {
   width: 100%;
   max-width: 520px;
@@ -277,6 +309,7 @@
   display: block;
 }
 
+/* Underlined label above video embeds */
 .project-watch-label {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 14px;
@@ -285,6 +318,7 @@
   margin: 8px 0 12px;
 }
 
+/* Mobile adjustments for headings, graphs, and two-column image grids */
 @media (max-width: 768px) {
   .project-subtitle-small {
     margin: -14px 0 16px;
@@ -306,6 +340,8 @@
     max-width: 100%;
   }
 }
+
+/* Centered hero image box for the DORA prototype */
 .project-dora-hero {
   width: 100%;
   max-width: 440px;
@@ -318,6 +354,7 @@
   display: block;
 }
 
+/* 4-column figure grid for DORA sketches and prototypes */
 .project-dora-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -325,12 +362,14 @@
   margin: 26px 0 32px;
 }
 
+/* Vertical card stacking image above caption */
 .project-dora-figure {
   margin: 0;
   display: flex;
   flex-direction: column;
 }
 
+/* Portrait 3:4 crop for DORA figure thumbnails */
 .project-dora-figure img {
   width: 100%;
   aspect-ratio: 3 / 4;
@@ -339,6 +378,7 @@
   margin-bottom: 8px;
 }
 
+/* Compact caption text for desktop DORA figures */
 .project-dora-figure figcaption {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 9.5px;
@@ -346,6 +386,7 @@
   color: #1f1f1f;
 }
 
+/* Tablet breakpoint: switch DORA grid to 2 columns */
 @media (max-width: 900px) {
   .project-dora-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -353,6 +394,7 @@
   }
 }
 
+/* Mobile breakpoint: single-column DORA layout with uncropped images and larger captions */
 @media (max-width: 600px) {
   .project-dora-hero {
     max-width: 100%;
@@ -375,6 +417,8 @@
     line-height: 1.5;
   }
 }
+
+/* Shrink-wrapped video container sized to native video dimensions up to 520px tall */
 .project-video-box--native {
   width: fit-content;
   max-width: 100%;
