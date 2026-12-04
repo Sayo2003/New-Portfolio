@@ -2,6 +2,9 @@ import "./ProjectDetail.css";
 
 // EasyPix case study / blog page documenting the 35mm film camera advertisement project
 function EasyPix() {
+  // Base path from Vite ("./" or "/New-Portfolio/") so assets resolve properly on GitHub Pages
+  const base = import.meta.env.BASE_URL;
+
   // Top row of 4 analogue photographs rendered in the Section 07 gallery
   // Relative paths ("./images/...") ensure images resolve cleanly on GitHub Pages
   const galleryRowOne = [
@@ -346,6 +349,18 @@ function EasyPix() {
           editing I was able to learn a lot and would be happy to participate in
           something similar in the future.
         </p>
+
+        {/* Final advertisement video section */}
+        <p className="project-watch-highlight">Here is the advertisement</p>
+        <div className="project-video-box">
+          <video controls playsInline preload="metadata">
+            <source
+              src={encodeURI(`${base}videos/EasyPixAdv_compressed.mp4`)}
+              type="video/mp4"
+            />
+            Your browser does not support the video tag.
+          </video>
+        </div>
       </section>
     </main>
   );

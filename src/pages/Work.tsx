@@ -67,7 +67,7 @@ function Work() {
         <p className="work-eyebrow">PROFESSIONAL EXPERIENCE</p>
         <h2 className="work-experience-title">My Experience</h2>
 
-        {/* Role header block with dates, location, and external Google Drive certificate link */}
+        {/* Role header block with dates, location, and underlined Google Drive certificate link */}
         <div className="work-exp-group">
           <p className="work-exp-line">UI/UX Designer</p>
           <p className="work-exp-line">ExpoysysDataLabs</p>

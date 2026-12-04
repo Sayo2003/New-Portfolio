@@ -166,4 +166,21 @@
   margin-top: 6px;
 }
 
-/* Underlined link styling for certificates
+/* Underlined link styling for certificates */
+.work-cert-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Keep the LinkedIn link plain without an underline */
+a.linkedin-link,
+a.linkedin-link:hover,
+a.linkedin-link:focus-visible {
+  text-decoration: none;
+}

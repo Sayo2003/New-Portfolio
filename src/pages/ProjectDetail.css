@@ -318,6 +318,20 @@
   margin: 8px 0 12px;
 }
 
+/* Highlighted badge label above video embeds (without underline) */
+.project-watch-highlight {
+  display: inline-block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #f5f3ee;
+  background-color: #26343b;
+  padding: 6px 12px;
+  border-radius: 3px;
+  text-decoration: none;
+  margin: 16px 0 12px;
+}
+
 /* Mobile adjustments for headings, graphs, and two-column image grids */
 @media (max-width: 768px) {
   .project-subtitle-small {
